@@ -1,0 +1,6 @@
+{
+  "name": "كليب جراب",
+  "description": "أداة تحميل فيديو ذكية من الحافظة بتصميم زمردي داكن تدعم وضع الروت (OnePlus 12) والنافذة العائمة واختيار الجودة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

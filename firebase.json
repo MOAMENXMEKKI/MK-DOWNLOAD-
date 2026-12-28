@@ -1,0 +1,6 @@
+{
+  "firestore": {
+    "database": "ai-studio-android-moamen-f9ef6f51-5770-4fa3-a605-478e21679f8c",
+    "rules": "firestore.rules"
+  }
+}

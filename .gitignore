@@ -1,0 +1,13 @@
+node_modules/
+.gradle/
+build/
+app/build/
+dist/
+dev-dist/
+Moamen.apk
+coverage/
+.DS_Store
+*.log
+*-debug.log
+.env*
+!.env.example

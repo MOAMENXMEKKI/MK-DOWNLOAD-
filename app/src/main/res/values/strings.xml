@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">كليب جراب</string>
+    <string name="brand_title_en">ClipGrab</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_downloads">التحميلات</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <string name="auto_max_label">أعلى جودة تلقائياً</string>
+    <string name="auto_max_short">Auto-Max</string>
+    <string name="root_status_active">الروت نشط</string>
+    <string name="root_status_unavailable">بدون روت</string>
+    <string name="root_status_checking">جاري الفحص…</string>
+    <string name="root_badge_short">Root</string>
+
+    <string name="quick_sheet_title">رابط فيديو مكتشف</string>
+    <string name="quick_sheet_empty_title">جاهز لالتقاط الروابط</string>
+    <string name="quick_sheet_empty_subtitle">انسخ رابط أي فيديو أو الصقه هنا لتحميله بأعلى جودة متاحة أو اختيار الصيغة.</string>
+    <string name="paste_link_btn">لصق رابط من الحافظة</string>
+    <string name="analyze_btn">فحص</string>
+    <string name="url_input_hint">https://example.com/video.mp4</string>
+    <string name="start_download_btn">بدء التحميل</string>
+    <string name="download_max_btn">تحميل أعلى جودة</string>
+    <string name="dismiss_cd">إخفاء البطاقة</string>
+    <string name="play_preview_cd">معاينة الفيديو</string>
+
+    <string name="quality_4k">4K UHD</string>
+    <string name="quality_1080">1080p HD</string>
+    <string name="quality_720">720p</string>
+    <string name="quality_audio">صوت فقط</string>
+
+    <string name="history_section_title">سجل التحميلات</string>
+    <string name="active_section_title">جاري التحميل</string>
+    <string name="see_all_btn">عرض الكل</string>
+    <string name="empty_history_title">لا توجد تحميلات بعد</string>
+    <string name="empty_history_subtitle">أي رابط فيديو تنسخه أو تشاركه مع التطبيق سيظهر هنا فوراً مع شريط التقدم.</string>
+
+    <string name="filter_all">الكل</string>
+    <string name="filter_active">نشط</string>
+    <string name="filter_completed">مكتمل</string>
+    <string name="filter_failed">متعثر</string>
+    <string name="clear_completed_btn">مسح المكتمل</string>
+
+    <string name="status_downloading">جاري التحميل</string>
+    <string name="status_queued">في الانتظار</string>
+    <string name="status_completed">مكتمل</string>
+    <string name="status_failed">تعذر التحميل</string>
+    <string name="status_cancelled">ملغى</string>
+    <string name="status_external_hint">صفحة خارجية — يدعم الروت عبر yt-dlp</string>
+
+    <string name="action_open_cd">فتح الملف</string>
+    <string name="action_retry_cd">إعادة المحاولة</string>
+    <string name="action_cancel_cd">إلغاء التحميل</string>
+    <string name="action_delete_cd">حذف من السجل</string>
+    <string name="action_copy_url_cd">نسخ الرابط</string>
+    <string name="action_share_cd">مشاركة الرابط</string>
+
+    <string name="settings_title">إعدادات الإضافة والروت</string>
+    <string name="settings_root_card_title">وضع الروت (OnePlus 12)</string>
+    <string name="settings_recheck_root">إعادة فحص صلاحية الروت</string>
+    <string name="settings_overlay_title">شريط حالة صغير فوق التطبيقات</string>
+    <string name="settings_overlay_subtitle">إشعار عائم لحظي يؤكد بدء التحميل دون فتح التطبيق</string>
+    <string name="settings_overlay_grant">منح الإذن</string>
+    <string name="settings_overlay_granted">مفعّل</string>
+    <string name="settings_notif_title">إشعارات المراقبة والتحميل</string>
+    <string name="settings_notif_subtitle">تبقِي خدمة التقاط الروابط نشطة في الخلفية</string>
+    <string name="settings_accessibility_title">خدمة مراقبة الحافظة (بديل الروت)</string>
+    <string name="settings_accessibility_subtitle">لقراءة روابط الفيديو عند عدم توفر صلاحية su</string>
+    <string name="settings_watcher_toggle">المراقب الصامت بالروت في الخلفية</string>
+    <string name="settings_watcher_subtitle">يقرأ الحافظة تلقائياً ويحمل بأعلى جودة دون فتح التطبيق</string>
+    <string name="settings_default_quality">الجودة الافتراضية</string>
+    <string name="settings_ytdlp_title">مسار yt-dlp (اختياري للروت)</string>
+    <string name="settings_ytdlp_hint">/data/local/tmp/yt-dlp</string>
+    <string name="settings_ytdlp_desc">يتيح استخراج صيغ الروابط الخارجية تلقائياً عبر su عند تثبيته على الجهاز.</string>
+    <string name="settings_save_dir">مجلد الحفظ</string>
+    <string name="settings_save_dir_value">Downloads/ClipGrab</string>
+    <string name="settings_root_script_title">دليل التفعيل على أندرويد 17</string>
+    <string name="settings_root_script_copy">نسخ أمر الفحص</string>
+
+    <string name="notification_channel_name">مراقب كليب جراب</string>
+    <string name="notification_channel_desc">إشعارات مراقبة الحافظة وحالة التحميل في الخلفية</string>
+    <string name="notification_watcher_title">كليب جراب يعمل في الخلفية</string>
+    <string name="notification_watcher_text">جاهز لالتقاط روابط الفيديو فور نسخها</string>
+    <string name="accessibility_service_desc">يساعد كليب جراب على رصد روابط الفيديو المنسوخة لبدء التحميل السريع أو إظهار نافذة اختيار الجودة.</string>
+    <string name="overlay_detected_label">تم التقاط رابط فيديو</string>
+    <string name="overlay_close">إغلاق</string>
+    <string name="overlay_download">بدء التحميل</string>
+</resources>
